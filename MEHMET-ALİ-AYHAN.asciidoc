@@ -1,0 +1,1 @@
+[![various tidying up tasks to silence nagging](https://github.com/isaacs/minimatch/actions/workflows/isaacs-makework.yml/badge.svg)](https://github.com/isaacs/minimatch/actions/workflows/isaacs-makework.yml)
